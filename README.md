@@ -1,4 +1,4 @@
-<h1 align="center">Gametrade Wrapper Rewrite</h1>
+<h1 align="center">Gametrade Wrapper</h1>
 
 <p align="center">
   <img alt="Python 3" src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white">
