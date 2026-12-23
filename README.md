@@ -79,3 +79,8 @@ except Gametrade_exception as error:
 - `remember_token_except`：入力が40文字か、前後に空白がないか確認してください。
 - `HTTP 302`：別ページに転送されました。ログイン状態を確認してください。
 - `Missing field` / `Invalid number`：想定した項目がないか、数値に変換できません。サイトの表示や HTML 構造が変わっていないか確認してください。
+
+
+## todo
+
+- 商品の投稿、編集
